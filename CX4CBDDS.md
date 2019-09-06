@@ -6,7 +6,7 @@
 1.  there are two sections in issue form, each separated by a horizontal rule (line)
 
 * the first section is for the **DEVELOPER** who works on the issue and provides two fields:
-      * One field is to provide an estimate (in hours) for the work needed and shall not be modified once entered.
+      * One field is to provide an estimate (in hours) for the work needed and __shall not__ be modified once entered.
       * The second field is used to provide a running total of the hours spent working on the issue and shall be updated every time the developer when the developer does work on this issue.
 
 ---
@@ -25,4 +25,4 @@ Once a new issue has been written and the title provided, click on the green __"
  2. Click on the issue that needs to be updated
  3. Click on the three dots at the top right of the issue box and select "edit"
  4. Edit the Issue
- 5. Click on the green "Update comment" box to save the update
+ 5. Click on the green __"Update comment"__ box to save the update
