@@ -25,3 +25,5 @@
  3. Click on the three dots at the top right of the issue box and select "edit"
  4. Edit the Issue
  5. Click on the green __"Update comment"__ box to save the update
+
+* [Go to Homne](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Home)
