@@ -1,21 +1,20 @@
-# Welcome to the CX4CBDDS wiki!
 
-## How to create an issue
+##  How to create an issue with time tracking
  1. Click on the "Issues" tab in the toolbar
 1.  Click on the green "New issue" button on the right of the screen
 1.  there are two sections in issue form, each separated by a horizontal rule (line)
 
-* the first section is for the **DEVELOPER** who works on the issue and provides two fields:
+### * the first section is for the **DEVELOPER** who works on the issue and provides two fields:
       * One field is to provide an estimate (in hours) for the work needed and __shall not__ be modified once entered.
       * The second field is used to provide a running total of the hours spent working on the issue and shall be updated every time the developer when the developer does work on this issue.
 
 ---
 
-* the second section is for the __REPORTER__ of the issue to provide a detailed description of the issue.
+### * the second section is for the __REPORTER__ of the issue to provide a detailed description of the issue.
 
-Becore submitting the issue, the __REPORTER__ __must__ enter a title for the issue at the top of the form.
+ 1.  First, the __REPORTER__ __must__ enter a title for the issue at the top of the form.
 
-Once a new issue has been written and the title provided, click on the green __"Submit new issue"__ button.
+ 1. Once a new issue has been written and the title provided, the __REPORTER__ clicks on the green __"Submit new issue"__ button to save the issue.
 
 ---
 
