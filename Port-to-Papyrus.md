@@ -9,7 +9,11 @@ To Do:
 * Custom classes need to be updated to work with Payrus editing domain.
 * All advice bindings need to be migrated
 
-
+## Port other menu actions
+To Do:
+* Show Port Type action
+* Refactor actions
+* and other menu actions that are not part of Add CX menu
 
 ## Advice binding:
 All advice bindings should be properly configured through Papyrus element type framework.
@@ -27,8 +31,16 @@ To Do:
 ## Deployment editor:
 
 ## Diagram customization
+To Do:
+* Port decoration
+* Palette customization
+* Connector dot edit part
+* Node view customization
+* Modeling assistance
 
 ## Code generation:
 Code generation is working.
 To Do: 
 * Progress dialog does not show up
+
+## IDL Import
