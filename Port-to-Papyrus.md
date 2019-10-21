@@ -19,9 +19,10 @@ To Do:
 All advice bindings should be properly configured through Papyrus element type framework.
 
 ## CX Properties view:
-Properties are displayed in a separate view.
+CBDDS Properties tab is integrated into Papyrus properties view.
 To Do:
-* All selection/browse dialogs need to be checked and updated.
+* All selection/browse dialogs need to be checked and updated. 
+* Port browse tab for element selection dialog
 * Navigation button does not work
 * Properties view not updated when the element is updated and vice versa.
 
