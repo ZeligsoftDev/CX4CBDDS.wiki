@@ -30,6 +30,9 @@ To Do:
 ## DDK migration: 
 
 ## Deployment editor:
+* Add advice binding to DeploymentPlan to close deployment editor
+* Port deployment Properties view
+* Select DeploymentPlan when the editor is selected
 
 ## Diagram customization
 To Do:
