@@ -31,8 +31,9 @@ To Do:
 
 ## Deployment editor:
 * Add advice binding to DeploymentPlan to close deployment editor
-* Port deployment Properties view
+* Port deployment Properties view, Remove other tabs if possible
 * Select DeploymentPlan when the editor is selected
+* Hide deployment parts from the model explorer
 
 ## Diagram customization
 To Do:
