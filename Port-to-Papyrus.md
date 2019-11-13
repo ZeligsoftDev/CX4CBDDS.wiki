@@ -1,6 +1,11 @@
 ## Profile migration:
 The DDS4CCM Domain profile is migrated to UML 5.0 manually. DDK tooling to be updated to generate up-to-date UML Profile at a later time.
 
+Some differences that need to be resolved.
+* InterfacePort conjugated should be mapped UML port conjugated
+* CORBAOperation return type mapping to UML operation type should be removed
+
+
 ## Add CX Menu:
 The AddCX menu tooling model is migrated manually. All tooling models should be generated from DDK once it is migrated to Papyrus. 
 All menu items show up in the Papyrus model explorer popup menu.
