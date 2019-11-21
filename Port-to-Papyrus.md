@@ -21,7 +21,7 @@ To Do:
 * and other menu actions that are not part of Add CX menu
 
 ## Advice binding:
-All advice bindings should be properly configured through Papyrus element type framework.
+All advice bindings should be properly configured through Papyrus element type framework. [Port to Papyrus: AdviceBindings](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Port-to-Papyrus:-AdviceBinding) shows a list of plugins in the RSA project of CX4CBDDS where advice bindings are used along with the associated advice classes and types.
 
 ## CX Properties view:
 CBDDS Properties tab is integrated into Papyrus properties view.
