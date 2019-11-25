@@ -42,6 +42,7 @@ To Do:
 
 ## Diagram customization
 To Do:
+* Support drag & drop strategies for CCMComponent, Home, Node, Interconnect, Bridge, and Resource
 * Port decoration
 * Palette customization
 * Connector dot edit part
