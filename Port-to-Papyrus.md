@@ -66,5 +66,6 @@ Need to check if the extension point works
 Code generation is working.
 To Do: 
 * Progress dialog does not show up
+* Worker functions do not show up. See [Generation of Worker Functions](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Generation-of-Worker-Functions).
 
 ## IDL Import
