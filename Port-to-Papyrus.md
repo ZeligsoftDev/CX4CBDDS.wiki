@@ -20,6 +20,11 @@ To Do:
 * Refactor actions
 * and other menu actions that are not part of Add CX menu
 
+# Model explorer customization
+* Element filter (hide elements that we don't want to show)
+* Display customization (hide stereotype, etc)
+* Display correct icons
+
 ## Advice binding:
 All advice bindings should be properly configured through Papyrus element type framework. [Port to Papyrus: AdviceBindings](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Port-to-Papyrus:-AdviceBinding) shows a list of plugins in the RSA project of CX4CBDDS where advice bindings are used along with the associated advice classes and types.
 
