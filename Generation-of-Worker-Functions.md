@@ -1,6 +1,6 @@
 **Why worker functions are not being generated in Papyrus?**
 
-The plugin extension shown below is declared in the "plugin.xml" file of the "com.zeligsoft.domain.dds4ccm" plugin. The editing domain id ("org.eclipse.gmf.runtime.emf.core.compatibility.MSLEditingDomain") used in this declaration represents an editing domain corresponds to the IBM UMLModeler class [1]. As the resource set listener class "DDS4CCMPortOperationsTrigger" is registered to this editing domain, it will receive notifications only for changes made to this editing domain.
+The plugin extension shown below is declared in the "plugin.xml" file of the "com.zeligsoft.domain.dds4ccm" plugin. The editing domain id ("org.eclipse.gmf.runtime.emf.core.compatibility.MSLEditingDomain") used in this declaration represents an editing domain corresponds to the IBM UMLModeler class [2]. As the resource set listener class "DDS4CCMPortOperationsTrigger" is registered to this editing domain, it will receive notifications only for changes made to this editing domain.
 <p>
 &lt;extension point="org.eclipse.emf.transaction.listeners"&gt;<br/>
 &nbsp;&nbsp;      &lt;listener class="com.zeligsoft.domain.dds4ccm.utils.DDS4CCMPortOperationsTrigger"&gt;<br/>
@@ -28,7 +28,7 @@ As this editing domain is different from the UMLModeler editing domain, our reso
 
 **Suggestion to resolve the issue:**
 
-One way we can resolve this problem is by registering the editing domain we create with an ID and then use that ID to replace the UMLModeler editing domain ID, wherever it is used [2].
+One way we can resolve this problem is by registering the editing domain we create with an ID and then use that ID to replace the UMLModeler editing domain ID, wherever it is used [1].
 
 			TransactionalEditingDomain.Registry.INSTANCE.add("org.eclipse.papyrus.editingDomain", editingDomain);
 
