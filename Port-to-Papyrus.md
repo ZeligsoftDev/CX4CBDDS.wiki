@@ -33,6 +33,10 @@ To Do:
 
 
 ## DDK migration: 
+* Port DDK to Papyrus. 
+* Should work with UML 5
+* Generate Papyrus element types for cbdds elements
+
 
 ## Deployment editor:
 * Add advice binding to DeploymentPlan to close deployment editor
