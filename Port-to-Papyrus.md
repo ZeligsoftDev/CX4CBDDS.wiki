@@ -46,8 +46,12 @@ To Do:
 * Port decoration
 * Palette customization
 * Connector dot edit part
-* Node view customization
+* Node view customization (compartments, border items, etc)
+* display/label customization
 * Modeling assistance
+
+## Connector extension point
+Need to check if the extension point works
 
 ## Code generation:
 Code generation is working.
