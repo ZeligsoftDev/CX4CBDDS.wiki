@@ -53,7 +53,7 @@ These changes allow the worker functions to be generated with the creation of a 
 **References:**<br/>
 [1] [Working with Transactional Editing Domains](https://www.linuxtopia.org/online_books/eclipse_documentation/eclipse_emf_model_transaction_developer_guide/topic/org.eclipse.emf.transaction.doc/references/overview/eclipse_emf_model_transaction_domains.html)
 
-[2] [Transactional Editing Domain Table](https://www.ibm.com/support/knowledgecenter/SSCLKU_7.5.5/com.ibm.xtools.modeler.doc.isv/other-ref-info/publicIds.html)
+[2] [Declaring a Listener on a Registered Editing Domain](https://www.ibm.com/support/knowledgecenter/en/SS4JE2_7.5.5/com.ibm.xtools.modeler.doc.isv/prog-guide/listening.html)
 ***
 
 All the places in RSA code where editing domain with id "org.eclipse.gmf.runtime.emf.core.compatibility.MSLEditingDomain" is used are as follows:
