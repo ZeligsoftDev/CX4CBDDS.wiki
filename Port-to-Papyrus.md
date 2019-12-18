@@ -41,6 +41,7 @@ To Do:
 * Port DDK to Papyrus. 
 * Should work with UML 5
 * Generate Papyrus element types for cbdds elements
+* Update menu model hint (IBM enumeration literal to Papyrus one)
 
 
 ## Deployment editor:
