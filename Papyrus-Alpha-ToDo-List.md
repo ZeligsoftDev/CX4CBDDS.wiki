@@ -1,7 +1,7 @@
-- Migration
+Migration
 * Port conjuagation
 
-- Custom property view
+Custom property view
 * Operation return type
 
 - Add ConnectionStatusListener connector palette item
