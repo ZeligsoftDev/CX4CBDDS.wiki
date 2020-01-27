@@ -6,6 +6,4 @@
 
 ## Links useful to CX Developers
 * [Papyrus Alpha Todo List](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Papyrus-Alpha-ToDo-List)
-* [Generation of Worker Functions](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Generation-of-Worker-Functions)
 * [Papyrus Port](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Port-to-Papyrus)
-* [Papyrus Advice Bindings](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Port-to-Papyrus:-AdviceBinding)
