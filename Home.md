@@ -3,3 +3,6 @@
 ## Table of contents
 * [Issue Creation and modification](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Issue-Creation)
 * [Using-CX-with-Papyrus](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Using-CX-with-Papyrus)
+
+## Links useful to CX Developers
+* [Title](link)
