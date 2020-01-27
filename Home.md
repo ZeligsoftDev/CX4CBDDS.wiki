@@ -5,4 +5,5 @@
 * [Using-CX-with-Papyrus](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Using-CX-with-Papyrus)
 
 ## Links useful to CX Developers
-* [Title](link)
+* [Papyrus Alpha Todo List](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Papyrus-Alpha-ToDo-List)
+* 
