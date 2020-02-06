@@ -36,6 +36,7 @@ To Do:
 * Navigation button does not work
 * Properties view not updated when the element is updated and vice versa.
 
+## Preference page
 
 ## DDK migration: 
 * Port DDK to Papyrus. 
@@ -54,6 +55,7 @@ To Do:
 To Do:
 * Support drag & drop strategies for CCMComponent, Home, Node, Interconnect, Bridge, and Resource
 * Port decoration
+* Assembly part decoration
 * Palette customization
 * Connector dot edit part
 * Node view customization (compartments, border items, etc)
