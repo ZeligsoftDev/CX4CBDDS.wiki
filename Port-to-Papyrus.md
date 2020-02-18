@@ -65,6 +65,8 @@ To Do:
 ## Connector extension point
 Need to check if the extension point works
 
+## External model reference
+
 ## Code generation:
 Code generation is working.
 To Do: 
