@@ -74,3 +74,26 @@ To Do:
 * Worker functions do not show up. See [Generation of Worker Functions](https://github.com/ZeligsoftDev/CX4CBDDS/wiki/Generation-of-Worker-Functions).
 
 ## IDL Import
+
+
+## Prioritized ToDo list
+
+* Component Wizard diagram creation
+* Domain diagram creation
+* Port icon decoration
+* Diagram label customization
+* Diagram content filter customization (show border items etc)
+
+Actions:
+* Show port type action
+* Repair worker function action
+* Repair deployment part action
+* Show source action
+* Toggle code tag nature action
+* Convert struct to field action
+* Convert field to struct action
+* Clean references action
+
+* Port DDK to Papyrus
+* Port conjugation migration
+* IDL Import
