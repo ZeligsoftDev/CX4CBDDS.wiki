@@ -78,11 +78,13 @@ To Do:
 
 ## Prioritized ToDo list
 
+
+* Port icon decoration
+* Diagram content filter customization (show border items etc)
+* Diagram label customization
 * Component Wizard diagram creation
 * Domain diagram creation
-* Port icon decoration
-* Diagram label customization
-* Diagram content filter customization (show border items etc)
+
 
 Actions:
 * Show port type action
@@ -93,6 +95,7 @@ Actions:
 * Convert struct to field action
 * Convert field to struct action
 * Clean references action
+
 
 * Port DDK to Papyrus
 * Port conjugation migration
