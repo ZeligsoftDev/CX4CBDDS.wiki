@@ -86,6 +86,7 @@ To Do:
 * Domain diagram creation
 * Implement diagram assistant
 * Diagram palette customization
+*
 
 Actions:
 * Show port type action
@@ -96,6 +97,7 @@ Actions:
 * Convert struct to field action
 * Convert field to struct action
 * Clean references action
+* Preference page
 
 DDK:
 * Port DDK to Papyrus
