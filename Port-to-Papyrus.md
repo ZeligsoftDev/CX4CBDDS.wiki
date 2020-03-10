@@ -84,7 +84,8 @@ To Do:
 * Diagram label customization
 * Component Wizard diagram creation
 * Domain diagram creation
-
+* Implement diagram assistant
+* Diagram palette customization
 
 Actions:
 * Show port type action
@@ -96,7 +97,7 @@ Actions:
 * Convert field to struct action
 * Clean references action
 
-
+DDK:
 * Port DDK to Papyrus
 * Port conjugation migration
 * IDL Import
