@@ -76,19 +76,16 @@ To Do:
 ## IDL Import
 
 
-## Prioritized ToDo list
-
-
+## Diagram ToDo list
+* Structure diagram customization (Palettes, label, and contents)
 * Port icon decoration
-* Diagram content filter customization (show border items etc)
-* Diagram label customization
-* Component Wizard diagram creation
-* Domain diagram creation
+* Component diagram customization (Palettes, label, and contents)
 * Implement diagram assistant
-* Diagram palette customization
-*
+* Component wizard diagram auto creation
+* Domain diagram auto creation
 
-Actions:
+## Other ToDo list:
+* Preference page
 * Show port type action
 * Repair worker function action
 * Repair deployment part action
@@ -97,9 +94,8 @@ Actions:
 * Convert struct to field action
 * Convert field to struct action
 * Clean references action
-* Preference page
 
-DDK:
+## DDK:
 * Port DDK to Papyrus
 * Port conjugation migration
 * IDL Import
